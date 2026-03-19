@@ -9,8 +9,7 @@ class EventSuggestion {
     required this.summary,
     required this.schedule,
     required this.decor,
-    required this.foodAndBeverage,
-    required this.budgetBreakdown,
+   
   });
 
   final String eventName;
@@ -22,8 +21,7 @@ class EventSuggestion {
   final String summary;
   final List<String> schedule;
   final List<String> decor;
-  final List<String> foodAndBeverage;
-  final Map<String, String> budgetBreakdown;
+
 
   factory EventSuggestion.fromJson(Map<String, dynamic> json) {
     final event = json['event'] as Map<String, dynamic>? ?? {}; // fallback
@@ -72,8 +70,7 @@ class EventSuggestion {
       'summary': summary,
       'schedule': schedule,
       'decor': decor,
-      'food_and_beverage': foodAndBeverage,
-      'budget_breakdown': budgetBreakdown,
+     
     };
   }
 }
